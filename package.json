@@ -1,0 +1,21 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "![image](https://github.com/user-attachments/assets/b783e21f-b08d-4aa4-be51-b17a9b5d497e)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bounyamine/.github.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bounyamine/.github/issues"
+  },
+  "homepage": "https://github.com/bounyamine/.github#readme"
+}
